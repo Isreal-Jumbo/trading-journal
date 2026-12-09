@@ -21,4 +21,6 @@ npm install
 npm run dev
 ```
 
+Vite 7 is used for the initial development setup. Vite 8's Rolldown native helper was blocked by Smart App Control on the development machine; Vite 7 starts and builds without changing that security setting.
+
 The first frontend milestone provides the React and TypeScript app shell. Supabase integration and journal features have not started yet.
