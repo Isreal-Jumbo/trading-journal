@@ -106,7 +106,10 @@ function AuthScreen() {
         const { data, error } = await supabase.auth.signUp({
           email,
           password,
-          options: { data: { display_name: displayName.trim() || null } },
+          options: {
+            data: { display_name: displayName.trim() || null },
+            emailRedirectTo: window.location.origin,
+          },
         })
         if (error) throw error
 
